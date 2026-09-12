@@ -14,6 +14,16 @@
 
 (package! evil-cleverparens)
 
+;; dependencies of opencode
+(package! plz)
+(package! plz-media-type)
+(package! plz-event-source)
+(package! opencode
+  :recipe (:host codeberg :repo "sczi/opencode.el"))
+
+(package! logseq
+  :recipe (:host github :repo "ataka/logseq"))
+
 ;; To install a package directly from a remote git repo, you must specify a
 ;; `:recipe'. You'll find documentation on what `:recipe' accepts here:
 ;; https://github.com/radian-software/straight.el#the-recipe-format
